@@ -1,6 +1,6 @@
 # AI Documentation Generator
 
-An AI-powered code documentation generator that automatically analyzes repositories and creates comprehensive documentation using advanced language models. The system employs a multi-agent architecture to perform specialized code analysis and generate structured documentation.
+Transform your codebase into comprehensive documentation automatically. Powered by advanced language models and a multi-agent architecture, this tool deploys specialized AI agents to analyze code structure, dependencies, data flow, and APIs—generating detailed, structured documentation for any repository.
 
 
 
